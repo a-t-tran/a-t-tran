@@ -7,7 +7,8 @@
 ╚══════════════════════════════════════════════════════════════╝
 ```
 
-# A.T. TRAN
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=20&pause=1000&color=39FF14&background=0D1117&center=true&vCenter=true&width=600&height=50&lines=A.T.+TRAN)](https://git.io/typing-svg)
+
 ### `$t0: CS Student`  `$t1: Builder`  `$t2: Always Compiling`
 
 </div>
@@ -25,9 +26,6 @@ main:
     li   $v0, 4          # print_string syscall
     la   $a0, name
     syscall
-
-    # as you can probably tell, I have a thing for the MARS look
-    # (currently running on 3 hrs of sleep and 2 cups of coffee)
 ```
 
 <br/>
@@ -56,6 +54,53 @@ main:
 |---|---|---|
 | `$a0` | **[Mips-assembler-disassembler](https://github.com/a-t-tran/Mips-assembler-disassembler)** | Python tool for assembling/disassembling MIPS instructions |
 | `$a1` | **[Paycheck-Calculator](https://github.com/a-t-tran/Paycheck-Calculator)** | Python tool for calculating paycheck details |
+
+## └────────────────────────────────────────────────────┘
+
+<br/>
+
+## ┌─[ PLANNED PROJECTS ]───────────────────────────────┐
+
+```
+-- queued in program memory --
+```
+
+- 🧬 **Sequence Alignment Engine** *(flagship)* — Needleman-Wunsch + Smith-Waterman from scratch, plus NFA/DFA-based motif search on real DNA/protein data
+- 📊 **Genomic Data Analysis Project** — pandas/BioPython pipeline on public NCBI/GEO datasets
+- 🗄️ **SQL Data Exploration Project** — bio-adjacent dataset, hands-on query practice
+- 🌳 **Phylogenetic Tree Construction** — UPGMA / neighbor-joining from sequence distances
+- 📈 **Causal Inference Project** — difference-in-differences on clinical trial–style data
+
+## └────────────────────────────────────────────────────┘
+
+<br/>
+
+## ┌─[ PET MONITOR ]────────────────────────────────────┐
+
+<div align="center">
+
+```
+              _
+             | |
+        _____' '______________
+       /                      \
+      /                        \
+     |       .----------.       |
+     |       |          |       |
+     |       |   (\(\   |  (o)   |
+     |  (@)  |  ( -.-)  |       |
+     |       | o_(")(")|  (o)   |
+     |       |          |       |
+      \       '----------'     /
+       \                      /
+        \____________________/
+```
+
+**NAME:** Terriermon   **MOOD:** 😄 thriving   **LVL:** 2 (compiling...)
+**LIKES:** fresh commits, clean builds, snack breaks, saying "Momentai!"
+**DISLIKES:** segfaults, merge conflicts, 8am lectures
+
+</div>
 
 ## └────────────────────────────────────────────────────┘
 
