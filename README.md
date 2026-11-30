@@ -25,6 +25,9 @@ main:
     li   $v0, 4          # print_string syscall
     la   $a0, name
     syscall
+
+    # as you can probably tell, I have a thing for the MARS look
+    # (currently running on 3 hrs of sleep and 2 cups of coffee)
 ```
 
 <br/>
@@ -61,12 +64,12 @@ main:
 ## ┌─[ STATISTICS ]─────────────────────────────────────┐
 
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=a-t-tran&show_icons=true&theme=green-dark&hide_title=false&bg_color=0d1117&title_color=39ff14&text_color=c9d1d9&icon_color=39ff14" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-t-tran&layout=compact&theme=green-dark&bg_color=0d1117&title_color=39ff14&text_color=c9d1d9" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=a-t-tran&show_icons=true&hide_border=true&bg_color=0d1117&title_color=39ff14&text_color=e6e6e6&icon_color=39ff14" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=a-t-tran&layout=compact&hide_border=true&bg_color=0d1117&title_color=39ff14&text_color=e6e6e6" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=a-t-tran&theme=green-dark&background=0d1117&stroke=39ff14&ring=39ff14&fire=39ff14&currStreakLabel=39ff14" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=a-t-tran&hide_border=true&background=0d1117&stroke=39ff14&ring=39ff14&fire=39ff14&currStreakLabel=e6e6e6&sideNums=e6e6e6&sideLabels=e6e6e6&dates=9e9e9e" />
 </p>
 
 ## └────────────────────────────────────────────────────┘
